@@ -1,0 +1,9 @@
+.btn-primary {
+    @apply px-4 py-2 rounded-md font-medium transition-colors cursor-pointer;
+    background-color: var(--color-accent);
+    color: white;
+
+    &:hover {
+        opacity: 0.9;
+    }
+}

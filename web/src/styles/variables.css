@@ -1,0 +1,44 @@
+@theme {
+    /* Enlazamos las variables de Tailwind a nuestras variables CSS */
+    --color-bg-primary: var(--bg-primary);
+    --color-bg-secondary: var(--bg-secondary);
+    --color-text-main: var(--text-main);
+    --color-text-muted: var(--text-muted);
+    --color-accent: var(--accent);
+    --color-border: var(--border);
+    /* Agregué este, es muy útil */
+}
+
+/* 1. TEMA CLARO (Por defecto) */
+:root {
+    /* Fondos: Blanco y Gris muy suave */
+    --bg-primary: #ffffff;
+    --bg-secondary: #f4f4f5;
+
+    /* Textos: Casi negro y Gris medio */
+    --text-main: #09090b;
+    --text-muted: #71717a;
+
+    /* Bordes: Gris suave para separar áreas */
+    --border: #e4e4e7;
+
+    /* Acento: Azul Ingeniero (se mantiene igual o se ajusta un poco) */
+    --accent: #2563eb;
+}
+
+/* 2. TEMA OSCURO (Se activa cuando el <html> tiene la clase 'dark') */
+.dark {
+    /* Fondos: Casi negro y Gris oscuro (Tus colores originales) */
+    --bg-primary: #0a0a0a;
+    --bg-secondary: #171717;
+
+    /* Textos: Blanco sucio y Gris plateado */
+    --text-main: #ededed;
+    --text-muted: #a1a1aa;
+
+    /* Bordes: Gris oscuro */
+    --border: #27272a;
+
+    /* Acento: Azul un poco más brillante para resaltar en negro */
+    --accent: #3b82f6;
+}

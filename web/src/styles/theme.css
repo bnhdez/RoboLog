@@ -1,0 +1,15 @@
+/* 1. Importamos Tailwind (Esto carga todo el framework) */
+@import "tailwindcss";
+
+/* 2. Importamos nuestras variables y configuración */
+@import "./variables.css";
+
+/* 3. Importamos componentes específicos */
+@import "./theme-files/buttons.css";
+
+/* Estilos globales básicos */
+body {
+    background-color: var(--color-bg-primary);
+    color: var(--color-text-main);
+    font-family: system-ui, -apple-system, sans-serif;
+}
